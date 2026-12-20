@@ -1,12 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.przeche.przepisy",
-      "sha256_cert_fingerprints": [
-        "AA:BB:CC:...:FF"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.przeche.przepisy",
+        "sha256_cert_fingerprints": ["9C:A5:75:B3:62:7E:DD:35:7B:D7:A1:BE:E0:1C:55:94:38:D1:79:BF:5D:C6:D7:1C:2D:C9:E1:AA:4B:67:46:E4"]
+      }
+    }]
